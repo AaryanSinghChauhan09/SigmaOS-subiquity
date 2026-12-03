@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-subiquity: subiquity component model.
 //!
 //! Real implementation: subiquity_items, events, validation, deterministic storage.
