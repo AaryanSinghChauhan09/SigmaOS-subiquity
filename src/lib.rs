@@ -1,5 +1,15 @@
-//! SigmaOS-subiquity — backend-dispatch library.
+//! SigmaOS-subiquity — Debian subiquity/curtin compatibility layer.
+//!
+//! Two halves: (1) backend dispatch to real `subiquity`/`curtin` tools
+//! when present, and (2) SigmaOS-native parsers for the autoinstall YAML
+//! schema and curtin row-based storage configs — the mechanism half of
+//! unattended Debian/Ubuntu Server installs.
 #![forbid(unsafe_code)]
+
+pub mod autoinstall;
+pub mod curtin;
+pub mod yaml;
+
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
