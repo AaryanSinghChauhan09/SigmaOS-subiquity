@@ -1,5 +1,6 @@
-//! Debian autoinstall schema — parses `autoinstall` YAML documents into a
-//! typed model, inspired by subiquity's autoinstall reference.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS autoinstall schema — parses `autoinstall` YAML documents into a
+//! typed model.
 //!
 //! The parser is deliberately tolerant: sections it does not model are
 //! preserved verbatim in [`Autoinstall::extra`] so nothing is silently
