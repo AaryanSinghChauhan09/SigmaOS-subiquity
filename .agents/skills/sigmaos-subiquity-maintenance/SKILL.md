@@ -1,6 +1,6 @@
 ---
 name: sigmaos-subiquity-maintenance
-description: Maintain SigmaOS-subiquity (system): Subiquity
+description: "Maintain SigmaOS-subiquity (system): Subiquity"
 ---
 
 # SigmaOS-subiquity Maintenance & Parity Skill
