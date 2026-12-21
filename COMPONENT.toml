@@ -3,7 +3,7 @@ name = "SigmaOS-subiquity"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Subiquity"
+description = "Curtin storage config parser — storage.config rows, curtin commands"
 upstream = []
 
 [contract]
