@@ -1,6 +1,6 @@
 # SigmaOS-subiquity
 
-- **Description:** Subiquity
+- **Description:** Curtin storage config parser — storage.config rows, curtin commands
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~1946 non-empty LOC
 - **Tests:** `tests/` present
