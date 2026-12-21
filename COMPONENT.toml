@@ -7,7 +7,7 @@ description = "Curtin storage config parser — storage.config rows, curtin comm
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-subiquity"]
 depends_on = []
 
 [maturity]
