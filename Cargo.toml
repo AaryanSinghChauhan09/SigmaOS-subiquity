@@ -3,7 +3,7 @@ name = "SigmaOS-subiquity"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS subiquity component - cloud"
+description = "Curtin storage config parser — storage.config rows, curtin commands"
 
 [lib]
 name = "subiquity"
