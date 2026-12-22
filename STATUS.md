@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Subiquity
+- **Description:** Curtin storage config parser — storage.config rows, curtin commands
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-subiquity` · Version `0.1.0` · Kind `cloud` · Category `Cloud`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
