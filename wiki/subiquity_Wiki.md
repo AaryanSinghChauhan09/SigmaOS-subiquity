@@ -4,7 +4,7 @@ Subiquity
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-subiquity`
 - **Maturity:** Implemented
 - **Language:** rust
 
