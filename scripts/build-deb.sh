@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Curtin storage config parser — storage.config rows, curtin commands
- Curtin storage config parser — storage.config rows, curtin commands
+ SigmaOS component: Curtin storage config parser — storage.config rows, curtin commands
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
