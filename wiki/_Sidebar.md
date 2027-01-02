@@ -1,6 +1,7 @@
 ## SigmaOS-subiquity
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-subiquity — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-subiquity — Regression Matrix
 - [SIGMAOS-SUBIQUITY_Wiki](SIGMAOS-SUBIQUITY_Wiki.md) — SigmaOS-SigmaOS-subiquity Component Wiki
 - [subiquity_Wiki](subiquity_Wiki.md) — SigmaOS-subiquity Component Wiki
