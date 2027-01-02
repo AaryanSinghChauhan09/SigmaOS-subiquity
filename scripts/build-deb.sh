@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-subiquity"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_subiquity" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-subiquity" \
         "${STAGE}/usr/bin/sigmaos-subiquity"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-subiquity/copyright"
